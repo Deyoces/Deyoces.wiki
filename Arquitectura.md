@@ -1,1 +1,1 @@
-#Aqui irá el detalle de la arquitectura del proyecto
+#Arquitectura de tu proyecto
