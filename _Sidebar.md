@@ -1,8 +1,8 @@
-# Exploración de secciones
+# índice de navegación
 
-Aquí tienes el acceso directo a todas las secciones
+Aquí podrás encontrar todas las secciones para poder implementar tu proyecto de manera rápida y simple.
 
-[Exploración del Proyecto](/Proyecto)
+[Exploración del proyecto](/Proyecto)
 
 [Arquitectura](/Arquitectura)
 
